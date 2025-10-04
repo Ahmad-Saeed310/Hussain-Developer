@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"
+      integrity="sha512-wOeEC+9qERAzhliwBFPDb6t8TiFFxdxG8vhK/Ygs7TuC44bpg8pg/X2/U/u+0X4fK05wb9id1EIipnF02+CFQw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Figtree:ital,wght@0,300..900;1,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./output.css" />
+    <link rel="stylesheet" href="./marquee.css" />
+
+    <title>Hussain Developer</title>
+  </head>
+
+  <body class="overflow-y-scroll scroll-smooth h-screen w-full">
+    <main>
+      <div
+        id="nav"
+        class="flex items-center justify-between fixed h-[7vh] w-[calc(100%-10vh)] px-[2vh] mx-[5vh] drop-shadow-xl backdrop-blur-sm z-10 rounded-full"
+      >
+        <div id="logo" class="flex items-center h-[8vh] w-[10vh]">
+          <img src="./image.png" alt="" />
+        </div>
+        <div id="elems">
+          <ul
+            class="flex space-x-6 text-lg font-medium bg-black/20 backdrop-blur-xl border border-white/30 shadow-lg px-[5vh] py-[1vh] rounded-full font-['poppins']"
+          >
+            <li>
+              <a
+                href="#home"
+                class="text-white hover:text-blue-500 border-r border-white pr-4"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="#about"
+                class="text-white hover:text-blue-500 border-r border-white pr-4"
+                >Works</a
+              >
+            </li>
+            <li>
+              <a
+                href="#services"
+                class="text-white hover:text-blue-500 border-r border-white pr-4"
+                >Process</a
+              >
+            </li>
+            <li>
+              <a href="#portfolio" class="text-white hover:text-blue-500"
+                >Gallery</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div id="contact" class="tracking-tighter flex items-center">
+          <button
+            class="bg-black text-white px-4 py-2 rounded-full hover:bg-blue-600 font-['poppins']"
+          >
+            Book a Call
+          </button>
+          <button
+            class="bg-black text-white px-2 py-2 cursor-pointer rounded-full hover:bg-blue-600 h-[5vh] w-[5vh]"
+          >
+            <i class="ri-arrow-right-up-line"></i>
+          </button>
+        </div>
+      </div>
+      <section
+        class="relative bg-[url(./House1.png)] bg-no-repeat bg-cover bg-center h-[100vh] w-full flex items-center justify-center animations"
+      >
+        <div class="absolute bg-black h-[100vh] w-full opacity-60"></div>
+        <div id="text" class="text-center absolute z-10">
+          <div id="heading" class="leading-[0.7]">
+            <h1
+              class="text-[170px] font-bold text-white poppins z-20 bganimation font-['poppins'] font-medium tracking-tighter"
+            >
+              Hussain
+            </h1>
+            <h1
+              class="text-5xl font-bold text-white font-['Figtree'] font-light developanimation"
+            >
+              Developer
+            </h1>
+          </div>
+        </div>
+        <div
+          id="texts"
+          class="flex items-center justify-between gap-[1vw] text-white absolute bottom-[2vh] left-0 poppins-semibold w-full font-['poppins'] overflow-hidden marquee"
+        >
+          <div class="flex animate-marquee gap-[2vw] whitespace-nowrap">
+            <div
+              id="text2"
+              class="relative backdrop-blur-xl border border-white/10 shadow-lg h-[15vh] w-[20vw] rounded-lg px-[1vh] flex-shrink-0"
+            >
+              <div id="name" class="flex items-center">
+                <h3 class="text-[5vh]">1000+</h3>
+                <div id="icon" class="h-[10vh]">
+                  <i class="ri-team-fill text-[9vh] absolute right-0"></i>
+                </div>
+              </div>
+              <h4 class="">Experienced Employees</h4>
+            </div>
+            <div
+              id="text2"
+              class="relative backdrop-blur-xl border border-white/10 shadow-lg h-[15vh] w-[20vw] rounded-lg px-[1vh] flex-shrink-0"
+            >
+              <div id="name" class="flex items-center">
+                <h3 class="text-[5vh]">100+</h3>
+                <div id="icon" class="h-[10vh]">
+                  <i class="ri-medal-2-fill text-[9vh] absolute right-0"></i>
+                </div>
+              </div>
+              <h4 class="inline w-full">Projects Completed</h4>
+            </div>
+            <div
+              id="text2"
+              class="relative backdrop-blur-xl border border-white/10 shadow-lg h-[15vh] w-[20vw] rounded-lg px-[1vh] flex-shrink-0"
+            >
+              <div id="name" class="flex items-center">
+                <h3 class="text-[5vh]">25000+</h3>
+                <div id="icon" class="h-[10vh]">
+                  <i class="ri-user-star-fill text-[9vh] absolute right-0"></i>
+                </div>
+              </div>
+              <h4>Happy customers</h4>
+            </div>
+            <div
+              id="text2"
+              class="relative backdrop-blur-xl border border-white/10 shadow-lg h-[15vh] w-[20vw] rounded-lg px-[1vh] flex-shrink-0"
+            >
+              <div id="name" class="flex items-center">
+                <h3 class="text-[5vh]">23+</h3>
+                <div id="icon" class="h-[10vh]">
+                  <i class="ri-government-line text-[9vh] absolute right-0"></i>
+                </div>
+              </div>
+              <h4>Years of Experience</h4>
+            </div>
+            <!-- Duplicate set for seamless loop -->
+            <div
+              id="text2"
+              class="relative backdrop-blur-xl border border-white/10 shadow-lg h-[15vh] w-[20vw] rounded-lg px-[1vh] flex-shrink-0"
+            >
+              <div id="name" class="flex items-center">
+                <h3 class="text-[5vh]">1000+</h3>
+                <div id="icon" class="h-[10vh]">
+                  <i class="ri-team-fill text-[9vh] absolute right-0"></i>
+                </div>
+              </div>
+              <h4 class="">Experienced Employees</h4>
+            </div>
+            <div
+              id="text2"
+              class="relative backdrop-blur-xl border border-white/10 shadow-lg h-[15vh] w-[20vw] rounded-lg px-[1vh] flex-shrink-0"
+            >
+              <div id="name" class="flex items-center">
+                <h3 class="text-[5vh]">100+</h3>
+                <div id="icon" class="h-[10vh]">
+                  <i class="ri-medal-2-fill text-[9vh] absolute right-0"></i>
+                </div>
+              </div>
+              <h4 class="inline w-full">Projects Completed</h4>
+            </div>
+            <div
+              id="text2"
+              class="relative backdrop-blur-xl border border-white/10 shadow-lg h-[15vh] w-[20vw] rounded-lg px-[1vh] flex-shrink-0"
+            >
+              <div id="name" class="flex items-center">
+                <h3 class="text-[5vh]">25000+</h3>
+                <div id="icon" class="h-[10vh]">
+                  <i class="ri-user-star-fill text-[9vh] absolute right-0"></i>
+                </div>
+              </div>
+              <h4>Happy customers</h4>
+            </div>
+            <div
+              id="text2"
+              class="relative backdrop-blur-xl border border-white/10 shadow-lg h-[15vh] w-[20vw] rounded-lg px-[1vh] flex-shrink-0"
+            >
+              <div id="name" class="flex items-center">
+                <h3 class="text-[5vh]">23+</h3>
+                <div id="icon" class="h-[10vh]">
+                  <i class="ri-government-line text-[9vh] absolute right-0"></i>
+                </div>
+              </div>
+              <h4>Years of Experience</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div id="ceo" class="h-[100vh]">
+        <div
+          id="text"
+          class="leading-[0.8] my-[5vh] pl-[10vh] poppins-semibold"
+        >
+          <h2 class="text-[10vh] font-['Figtree'] font-medium">CEO's</h2>
+          <h2 class="text-[8vh] ml-[20vh] font-['Figtree'] font-semibold">
+            Message
+          </h2>
+        </div>
+        <div id="contains" class="flex mx-[5vw]">
+          <div
+            class="bg-[url(./ceoImage.jpeg)] h-[50vh] w-[40vw] mx-auto bg-cover bg-top"
+          ></div>
+
+          <p
+            class="text-left w-[40vw] mx-[10vw] text-[1vw] poppins-semibold gsaptext font-['poppins'] font-semibold"
+          >
+            As the CEO of Hussain Developers, I am proud to lead a team
+            committed to providing quality housing solutions across South
+            Punjab. With 7 projects in Bahawalpur, we understand the importance
+            of a safe, secure, and comfortable home. Our mission is to offer
+            modern, high-quality housing that caters to your needs and
+            preferences
+
+            <span class="pt-[3vh] font-['poppins'] font-light">
+              We prioritize excellence by continuously improving our products
+              and services to meet your evolving needs. Our goal is to create
+              functional and sustainable communities and building trust and
+              loyalty with our customers. Thank you for choosing Hussain
+              Developers as your preferred housing solution. We look forward to
+              serving you for years to come.
+            </span>
+          </p>
+        </div>
+      </div>
+      <div id="facilitites" class="w-full relative">
+        <div
+          id="introfacility"
+          class="h-screen w-full bg-black  text-white text-[5vh] sticky top-0 z-10"
+        >
+          <h3
+            class="text-9xl md:text-9xl font-bold tracking-tight font-['Figtree']"
+          >
+            Facilities
+          </h3>
+        </div>
+        <section
+          id="sec1"
+          class="w-full h-screen  text-white flex flex-col items-center justify-center px-6 pt-[20vh] sticky top-0 z-10"
+        >
+          <div class="max-w-6xl w-full bg-cover h-[80vh] bg-no-repeat bg-[url('https://images.unsplash.com/photo-1508724547755-22fa72fcbe24?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')]">
+            <!-- Heading -->
+            <header class="mb-12">
+              <h2
+                class="text-9xl md:text-9xl font-bold tracking-tight font-['Figtree']"
+              >
+                
+                <span
+                  class="text-white/80 md:text-8xl font-['Figtree'] font-light"
+                  >01</span
+                >
+                <span class="text-3xl font-['Figtree'] font-light"
+                  >Hussain Developers</span
+                >
+              </h2>
+              <!-- <p class="text-sm text-gray-300 mt-2">Hussain Developers</p> -->
+            </header>
+
+            <!-- Content Grid -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start w-full"
+            >
+             
+              <div class="space-y-6">
+                <h3 class="text-2xl md:text-5xl font-semibold font-['poppins']">
+                  Masjid at the Heart
+                </h3>
+                <p class="text-gray-300 leading-relaxed text-sm font-['Figtree'] font-semibold md:text-base">
+                  Our society features a thoughtfully built mosque that serves
+                  as both a place of worship and a symbol of unity. Residents
+                  enjoy the ease of offering daily prayers close to home, while
+                  the mosque’s calm surroundings foster spiritual peace. It is
+                  more than just a facility — it is the soul of the community.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="sec2"
+          class="w-full h-screen  text-white flex flex-col items-center justify-center px-6 pt-[20vh] sticky top-0 z-10"
+        >
+          <div class="max-w-6xl w-full bg-cover h-[80vh] bg-no-repeat bg-[url('https://images.unsplash.com/photo-1704711132557-4a62442be4b4?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')]">
+            <!-- Heading -->
+            <header class="mb-12">
+              <h2
+                class="text-9xl md:text-9xl font-bold tracking-tight font-['Figtree']"
+              >
+                
+                <span
+                  class="text-white/80 md:text-8xl font-['Figtree'] font-light"
+                  >02</span
+                >
+                <span class="text-3xl font-['Figtree'] font-light"
+                  >Hussain Developers</span
+                >
+              </h2>
+              <!-- <p class="text-sm text-gray-300 mt-2">Hussain Developers</p> -->
+            </header>
+
+            <!-- Content Grid -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start w-full  "
+            >
+             
+              <div class="space-y-6">
+                <h3 class="text-2xl md:text-5xl font-semibold font-['poppins']">
+                  25 Kanal Central Park
+                </h3>
+                <p class="text-gray-300 leading-relaxed text-sm font-['Figtree'] font-semibold md:text-base">
+                A vast green escape spread over 25 kanal, designed as the heart
+                of the community. The Central Park offers serene walking tracks,
+                open-air sitting areas, and spaces for recreation. Whether for a
+                morning jog, an evening stroll, or a family picnic, it provides
+                a refreshing environment that connects residents with nature.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="sec"
+          class="w-full h-screen  text-white flex flex-col items-center justify-center px-6 pt-[20vh] sticky top-0 z-10"
+        >
+          <div class="max-w-6xl w-full bg-cover h-[80vh] bg-no-repeat bg-[url('https://images.unsplash.com/photo-1715777412838-809659f8d03d?q=80&w=855&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')]">
+            <!-- Heading -->
+            <header class="mb-12">
+              <h2
+                class="text-9xl md:text-9xl font-bold tracking-tight font-['Figtree']"
+              >
+                
+                <span
+                  class="text-white/80 md:text-8xl font-['Figtree'] font-light"
+                  >03</span
+                >
+                <span class="text-3xl font-['Figtree'] font-light"
+                  >Hussain Developers</span
+                >
+              </h2>
+              <!-- <p class="text-sm text-gray-300 mt-2">Hussain Developers</p> -->
+            </header>
+
+            <!-- Content Grid -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start w-full"
+            >
+             
+              <div class="space-y-6">
+                <h3 class="text-2xl md:text-5xl font-semibold font-['poppins']">
+              International Level School
+                </h3>
+                <p class="text-gray-300 leading-relaxed text-sm font-['Figtree'] font-semibold md:text-base">
+                 A world-class institute offering modern classrooms, advanced teaching methods, and global-standard education. With expert faculty and a focus on holistic growth, it prepares students to excel both academically and personally in today’s competitive world.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="sec"
+          class="w-full h-screen  text-white flex flex-col items-center justify-center px-6 pt-[20vh] sticky top-0 z-10"
+        >
+          <div class="max-w-6xl w-full bg-cover h-[80vh] bg-no-repeat bg-[url('https://images.unsplash.com/photo-1665848383782-1ea74efde68f?q=80&w=890&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')]">
+            <!-- Heading -->
+            <header class="mb-12">
+              <h2
+                class="text-9xl md:text-9xl font-bold tracking-tight font-['Figtree']"
+              >
+                
+                <span
+                  class="text-white/80 md:text-8xl font-['Figtree'] font-light"
+                  >04</span
+                >
+                <span class="text-3xl font-['Figtree'] font-light"
+                  >Hussain Developers</span
+                >
+              </h2>
+              <!-- <p class="text-sm text-gray-300 mt-2">Hussain Developers</p> -->
+            </header>
+
+            <!-- Content Grid -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start w-full"
+            >
+             
+              <div class="space-y-6">
+                <h3 class="text-2xl md:text-5xl font-semibold font-['poppins']">
+                 24/7 CCTV Surveillance
+                </h3>
+                <p class="text-gray-300 leading-relaxed text-sm font-['Figtree'] font-semibold md:text-base">
+                  Round-the-clock monitoring ensures the safety and peace of mind of every resident. With advanced CCTV cameras installed across the community, every corner is secured to provide a safe and worry-free environment for families.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="sec"
+          class="w-full h-screen  text-white flex flex-col items-center justify-center px-6 pt-[20vh] sticky top-0 z-10"
+        >
+          <div class="max-w-6xl w-full bg-cover h-[80vh] bg-no-repeat bg-[url('https://images.unsplash.com/photo-1635930376276-b3440fe224e5?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')]">
+            <!-- Heading -->
+            <header class="mb-12">
+              <h2
+                class="text-9xl md:text-9xl font-bold tracking-tight font-['Figtree']"
+              >
+                
+                <span
+                  class="text-white/80 md:text-8xl font-['Figtree'] font-light"
+                  >05</span
+                >
+                <span class="text-3xl font-['Figtree'] font-light"
+                  >Hussain Developers</span
+                >
+              </h2>
+              <!-- <p class="text-sm text-gray-300 mt-2">Hussain Developers</p> -->
+            </header>
+
+            <!-- Content Grid -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start w-full"
+            >
+             
+              <div class="space-y-6">
+                <h3 class="text-2xl md:text-5xl font-semibold font-['poppins']">
+                 Cash & Carry Stores
+                </h3>
+                <p class="text-gray-300 leading-relaxed text-sm font-['Figtree'] font-semibold md:text-base">
+                  Our society features a thoughtfully built mosque that serves
+                  as both a place of worship and a symbol of unity. Residents
+                  enjoy the ease of offering daily prayers close to home, while
+                  the mosque’s calm surroundings foster spiritual peace. It is
+                  more than just a facility — it is the soul of the community.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="sec"
+          class="w-full h-screen  relative text-white flex flex-col items-center justify-center px-6 pt-[20vh] sticky top-0 z-10"
+        >
+          <div class="max-w-6xl w-full bg-cover h-[80vh] bg-no-repeat bg-[url('https://i.pinimg.com/1200x/94/e9/d2/94e9d2245dfdec014535be79ee2ae6b4.jpg')]">
+            <!-- Heading -->
+             <div class="absolute   bg-black/50 opacity-60"></div>
+            <header class="mb-12">
+              <h2
+                class="text-9xl md:text-9xl font-bold tracking-tight font-['Figtree']"
+              >
+                
+                <span
+                  class="text-white/80 md:text-8xl font-['Figtree'] font-light"
+                  >06</span
+                >
+                <span class="text-3xl font-['Figtree'] font-light"
+                  >Hussain Developers</span
+                >
+              </h2>
+              <!-- <p class="text-sm text-gray-300 mt-2">Hussain Developers</p> -->
+            </header>
+
+            <!-- Content Grid -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start w-full"
+            >
+             
+              <div class="space-y-6">
+                <h3 class="text-2xl md:text-5xl font-semibold font-['poppins']">
+                  Biggest Housing scheme in Bahawalpur
+                </h3>
+                <p class="text-gray-300 leading-relaxed text-sm font-['Figtree'] font-semibold md:text-base">
+                  Our society features a thoughtfully built mosque that serves
+                  as both a place of worship and a symbol of unity. Residents
+                  enjoy the ease of offering daily prayers close to home, while
+                  the mosque’s calm surroundings foster spiritual peace. It is
+                  more than just a facility — it is the soul of the community.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+   </div>
+      <div id="awards" class="h-[120vh] w-full pt-[10vh]">
+        <div class="max-w-6xl mx-auto">
+          <!-- Header -->
+          <div
+            class="flex items-center justify-between border-b border-gray-200 pb-4 mb-6 font-['Figtree']"
+          >
+            <h2 class="text-9xl font-bold text-black font-light gsaptext">
+              07
+            </h2>
+            <h2 class="text-7xl font-semibold text-black gsaptext">Awards</h2>
+          </div>
+
+          <!-- Awards List -->
+          <ul
+            class="space-y-12 elems text-2xl text-black font-['poppins'] gsaptext"
+          >
+            <li class="flex justify-between border-b border-gray-200 pb-2">
+              <span class=""
+                >01&nbsp;&nbsp; Asia Pacific International Property Awards,
+                Kuala Lumpur, Malaysia</span
+              >
+              <span class="text-black font-regular">2021</span>
+            </li>
+            <li class="flex justify-between border-b border-gray-200 pb-2">
+              <span class=""
+                >02&nbsp;&nbsp; Highly Commended Leisure Interior</span
+              >
+              <span class="text-black font-regular">2021</span>
+            </li>
+            <li class="flex justify-between border-b border-gray-200 pb-2">
+              <span class="">03&nbsp;&nbsp; Best 5-Star Golf Development</span>
+              <span class="text-black font-regular">2021</span>
+            </li>
+            <li class="flex justify-between border-b border-gray-200 pb-2">
+              <span class=""
+                >04&nbsp;&nbsp; Best 5-Star Leisure Architecture</span
+              >
+              <span class="text-black font-regular">2021</span>
+            </li>
+            <li class="flex justify-between border-b border-gray-200 pb-2">
+              <span class=""
+                >05&nbsp;&nbsp; Highly Commended Hi-Rise Architecture</span
+              >
+              <span class="text-black font-regular">2021</span>
+            </li>
+            <li class="flex justify-between border-b border-gray-200 pb-2">
+              <span class=""
+                >06&nbsp;&nbsp; Highly Commended Retail Interior</span
+              >
+              <span class="text-black font-regular">2021</span>
+            </li>
+            <li class="flex justify-between border-b border-gray-200 pb-2">
+              <span class=""
+                >07&nbsp;&nbsp; Highly Commended Leisure Interior</span
+              >
+              <span class="text-black font-regular">2021</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="footer" class="bg-gray-50 h-screen flex flex-col">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Left Side (Image + Logo) -->
+          <div class="flex flex-col items-center space-y-2">
+            <img
+              src="Concrete.png"
+              alt="Interior"
+              class="w-full h-[70vh] object-cover px-12"
+            />
+            <img src="image.png" alt="Logo" class="h-[30vh]" />
+          </div>
+
+          <!-- Middle (Navigation) -->
+          <div
+            class="flex flex-col items-start justify-center space-y-4 gsaptext"
+          >
+            <h3 class="text-sm text-gray-400">(Navigation)</h3>
+            <nav
+              class="text-5xl font-['poppins'] font-semibold space-y-2 gsaptext"
+            >
+              <a href="#" class="block hover:text-stone-500 transition">Home</a>
+              <a href="#" class="block hover:text-stone-500 transition"
+                >Works</a
+              >
+              <a href="#" class="block hover:text-stone-500 transition"
+                >Process</a
+              >
+              <a href="#" class="block hover:text-stone-500 transition"
+                >Gallery</a
+              >
+              <a href="#" class="block hover:text-stone-500 transition"
+                >Contact Us</a
+              >
+            </nav>
+          </div>
+
+          <!-- Right Side (Acknowledgement + Info) -->
+          <div
+            class="flex flex-col justify-between space-y-6 font-['Figtree'] font-semibold leading-none"
+          >
+            <div>
+              <h3
+                class="text-sm text-gray-700 font-['poppins'] gsaptext font-semibold mt-[10vh]"
+              >
+                (acknowledgement)
+              </h3>
+              <p class="text-gray-700 mt-2 gsaptext">
+                We respectfully acknowledge the Turrbal people, the Traditional
+                Owners and Custodians of the Country on which we work. We pay
+                our respects to Elders past and present, and acknowledge their
+                continuing connection to land, sea and community.
+              </p>
+            </div>
+
+            <div class="gsaptext">
+              <h3 class="text-sm text-gray-700 font-['poppins'] font-semibold">
+                (Info)
+              </h3>
+              <p class="mt-2">
+                <strong>A:</strong> Jhangi Wala Road Oppt Sir Sadiq Hospital
+              </p>
+              <p><strong>E:</strong> Hussaindevelopers.builders@gmail.com</p>
+              <p><strong>P:</strong> 0304-1111490</p>
+
+              <div
+                id="googlemap"
+                class="rounded-full h-[40vh] w-auto rounded-lg"
+              >
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7974.047019259184!2d71.69074874980674!3d29.35376477532911!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b9114cf1279d5%3A0xe33e46eeb3bc9245!2sHussain%20Developers%20%26%20Builders!5e0!3m2!1sen!2s!4v1759204440925!5m2!1sen!2s"
+                  width="400"
+                  height="300"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+
+              <div class="mt-auto text-right px-8 pb-6">
+                <h1 class="text-6xl font-bold text-gray-900">Hussain</h1>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Brand Name -->
+      </div>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
